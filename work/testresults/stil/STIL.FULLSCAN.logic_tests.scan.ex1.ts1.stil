@@ -1,0 +1,354 @@
+STIL 1.0; 
+
+//***************************************************************************//
+//                             STIL VECTOR FILE                              //
+//Cadence(R) Modus(TM) DFT Software Solution, Version 19.12-s004_1, built Dec//
+//***************************************************************************//
+//                                                                           //
+//  FILE CREATED..............April 28, 2026 at 18:19:26                     //
+//                                                                           //
+//  PROJECT NAME..............work                                           //
+//                                                                           //
+//  TESTMODE..................FULLSCAN                                       //
+//                                                                           //
+//  INEXPERIMENT..............logic_tests                                    //
+//                                                                           //
+//  TDR.......................dummy.tdr                                      //
+//                                                                           //
+//  TEST PERIOD...............80.000   TEST TIME UNITS...........ns          //
+//  TEST PULSE WIDTH..........8.000                                          //
+//  TEST STROBE OFFSET........72.000   TEST STROBE TYPE..........edge        //
+//  TEST BIDI OFFSET..........0.000                                          //
+//  TEST PI OFFSET............0.000    X VALUE...................Z           //
+//                                                                           //
+//                                     SCAN OVERLAP..............yes         //
+//  SCAN PERIOD...............80.000   SCAN TIME UNITS...........ns          //
+//  SCAN PULSE WIDTH..........8.000                                          //
+//  SCAN STROBE OFFSET........8.000    SCAN STROBE TYPE..........edge        //
+//  SCAN BIDI OFFSET..........0.000                                          //
+//  SCAN PI OFFSET............0.000    X VALUE...................Z           //
+//                                                                           //
+//                                                                           //
+//   Individually set PIs                                                    //
+//  "CK" (PI # 1)                                                            //
+//  TEST OFFSET...............8.000    PULSE WIDTH...............8.000       //
+//  SCAN OFFSET...............16.000   PULSE WIDTH...............8.000       //
+//                                                                           //
+//  Active TESTMODEs TM = 1 ..FULLSCAN                                       //
+//                                                                           //
+//  EXPERIMENT................1  Name = logic_tests                          //
+//  DATA FORMAT...............binary                                         //
+//                                                                           //
+//  TEST SECTION..............1        TEST SECTION TYPE.........scan        //
+//                                                                           //
+//  The range of Tests in this Test Section......................1:1         //
+//                                                                           //
+//  TESTER TERMINATION........none     TERMINATION DOMINATION....tester      //
+//                                                                           //
+//***************************************************************************//
+
+  Include "STIL.FULLSCAN.logic_tests.signals.stil"; 
+
+//***************************************************************************//
+//                            TIMING DEFINITIONS                             //
+//***************************************************************************//
+
+  Timing { 
+
+    WaveformTable "test_cycle" { Period '80.000000ns' ; 
+      Waveforms { 
+        "CK" { 01ZP { '0ns' P/P/P/P;  '8.000000ns' D/U/Z/U; '16.000000ns' D/U/Z/D; } } 
+        "GND" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "SE" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "VDD" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "dft_sdi_1" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "dft_sdi_2" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "dft_sdi_3" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "dft_sdi_4" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "dft_sdi_5" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "dft_sdi_6" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "dft_sdi_7" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3065gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3066gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3067gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3068gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3069gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3070gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3071gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3072gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3073gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3074gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3075gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3076gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3077gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3078gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3079gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3080gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3081gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3082gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3083gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3084gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3085gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3086gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3087gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3088gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3089gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3090gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3091gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3092gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3093gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3094gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3095gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3097gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3098gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3099gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3100gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "scan_in" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "dft_sdo_1" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "dft_sdo_2" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "dft_sdo_3" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "dft_sdo_4" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "dft_sdo_5" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "dft_sdo_6" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "dft_sdo_7" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3104gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3105gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3106gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3107gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3108gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3109gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3110gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3111gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3112gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3113gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3114gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3115gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3116gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3117gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3118gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3119gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3120gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3121gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3122gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3123gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3124gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3125gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3126gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3127gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3128gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3129gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3130gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3131gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3132gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3133gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3134gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3135gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3136gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3137gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3138gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3139gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3140gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3141gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3142gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3143gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3144gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3145gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3146gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3147gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3148gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3149gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3150gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3151gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "n3152gat" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+        "scan_out" { LHTX { '0ns' X/X/X/X; '72.000000ns' L/H/T/X; } } 
+    } } 
+
+    WaveformTable "scan_cycle_TM_1" { Period '80.000000ns' ; 
+      Waveforms { 
+        "CK" { 01ZP { '0ns' P/P/P/P;  '16.000000ns' D/U/Z/U; '24.000000ns' D/U/Z/D; } } 
+        "GND" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "SE" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "VDD" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "dft_sdi_1" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "dft_sdi_2" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "dft_sdi_3" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "dft_sdi_4" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "dft_sdi_5" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "dft_sdi_6" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "dft_sdi_7" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3065gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3066gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3067gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3068gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3069gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3070gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3071gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3072gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3073gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3074gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3075gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3076gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3077gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3078gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3079gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3080gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3081gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3082gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3083gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3084gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3085gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3086gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3087gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3088gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3089gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3090gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3091gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3092gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3093gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3094gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3095gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3097gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3098gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3099gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "n3100gat" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "scan_in" { 01Z  { '0.000000ns' D/U/Z; } } 
+        "dft_sdo_1" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "dft_sdo_2" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "dft_sdo_3" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "dft_sdo_4" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "dft_sdo_5" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "dft_sdo_6" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "dft_sdo_7" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3104gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3105gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3106gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3107gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3108gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3109gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3110gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3111gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3112gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3113gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3114gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3115gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3116gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3117gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3118gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3119gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3120gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3121gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3122gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3123gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3124gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3125gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3126gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3127gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3128gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3129gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3130gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3131gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3132gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3133gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3134gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3135gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3136gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3137gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3138gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3139gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3140gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3141gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3142gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3143gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3144gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3145gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3146gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3147gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3148gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3149gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3150gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3151gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "n3152gat" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+        "scan_out" { LHTX { '0ns' X/X/X/X; '8.000000ns' L/H/T/X; } } 
+    } } 
+} 
+
+//***************************************************************************//
+//                               TEST VECTORS                                //
+//***************************************************************************//
+
+PatternBurst 
+  MAIN_BRST { Termination { "ALLPOs" TerminateOff; } 
+              PatList { MAIN_TEST; } } 
+
+PatternExec 
+  MAIN_EXEC { PatternBurst MAIN_BRST; } 
+
+Pattern 
+  MAIN_TEST { 
+
+//***************************************************************************//
+//  TESTER LOOP...............1        PROCEDURES HAVE MEMORY....no          //
+//                                                                           //
+//  The range of Tests in this Tester Loop.......................1:1         //
+//                                                                           //
+//  TEST PROCEDURE............1        TYPE......................init        //
+//  SLOW TO TURN OFF..........false    SEQUENCES HAVE MEMORY.....no          //
+//  TEST SEQUENCE.............         TYPE......................init        //
+//***************************************************************************//
+
+//  Processing the Static: EVENT 1.1.1.1.1.1.1;  Stim_PI; 
+  Macro "TEST" { 
+    "ALLPIs" = 0Z1 \r44 Z ; 
+    "ALLPOs" = \r57 X ; } 
+
+//***************************************************************************//
+//  TEST PROCEDURE............2        TYPE......................normal      //
+//                                                                           //
+//  The range of Tests in this Test Procedure....................1:1         //
+//                                                                           //
+//  SLOW TO TURN OFF..........false    SEQUENCES HAVE MEMORY.....no          //
+//  STATIC FAULTS.............1143     PERCENT STATIC FAULTS.....18.964659   //
+//  DYNAMIC FAULTS............994      PERCENT DYNAMIC FAULTS....16.506144   //
+//  TEST SEQUENCE.............1        TYPE......................normal      //
+//***************************************************************************//
+
+//  Processing the Static: EVENT 1.1.1.2.1.1.1;  Scan_Load;  (no_overlap) 
+// Inserted the Scan Sequence:  Scan_Preconditioning_Sequence  
+//  Inserted the Static: EVENT Stim_PI; 
+  Macro "TEST" { 
+    "ALLPIs" = 0Z1 \r44 Z ; 
+    "ALLPOs" = \r57 X ; } 
+// Inserted the Scan Sequence # 1;  Scan_Sequence  
+  Macro "SCAN_TM_1" { 
+    "CR_1_TM_1" = 00111100011110001111; 
+    "CR_2_TM_1" = 00111100011110001111; 
+    "CR_3_TM_1" = 00111100011110001111; 
+    "CR_4_TM_1" = 00111100011110001111; 
+    "CR_5_TM_1" = 00111100011110001111; 
+    "CR_6_TM_1" = 00111100011110001111; 
+    "CR_7_TM_1" = 00111100011110001111; 
+    "CR_8_TM_1" = 00111100011110001111; } 
+
+//  Processing the Static: EVENT 1.1.1.2.1.2.1;  Scan_Unload;  (no_overlap) 
+  "1.1.1.2.1.2": 
+// Inserted the Scan Sequence:  Scan_Preconditioning_Sequence  
+//  Inserted the Static: EVENT Stim_PI; 
+  Macro "TEST" { 
+    "ALLPIs" = 0Z1Z1111111 \r35 Z 1; 
+    "ALLPOs" = \r57 X ; } 
+// Inserted the Scan Sequence # 2;  Scan_Sequence  
+  Macro "SCAN_TM_1" { 
+    "OR_1_TM_1" = HHLLLLHHHLLLLHHHLLLL; 
+    "OR_2_TM_1" = HHLLLLHHHLLLLHHHLLLL; 
+    "OR_3_TM_1" = HHLLLLHHHLLLLHHHLLLL; 
+    "OR_4_TM_1" = LLHHHHLLLHHHHLLLHHHH; 
+    "OR_5_TM_1" = LLHHHHLLLHHHHLLLHHHH; 
+    "OR_6_TM_1" = LLHHHHLLLHHHHLLLHHHH; 
+    "OR_7_TM_1" = HHLLLLHHHLLLLHHHLLLL; 
+    "OR_8_TM_1" = LLHHHHLLLHHHHLLLHHHH; } 
+
+// Inserted final non-scan Pattern
+  Macro "TEST" { 
+    "ALLPIs" = 0Z1Z0000000 \r35 Z 0; 
+    "ALLPOs" = \r57 X ; } 
+  } 

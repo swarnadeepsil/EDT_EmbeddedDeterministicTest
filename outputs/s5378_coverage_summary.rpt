@@ -1,0 +1,29 @@
+Starting Command: report_faults 
+
+INFO (TDA-015): Log File: /home/user02/Desktop/EE25M113_genus/EDT4/work/testresults/logs/log_report_faults_logic_tests_042826181930-377932000 [end TDA_015]
+
+ERROR (TFW-021): The option -summary is not valid for the report_faults command line.  [end TFW_021] 
+ERROR (TFW-921): Option -EXPERIMENT requires other option(s) which were not specified. If the other option isn't a valid option for the command, it may be a testmode characteristic. See the msgHelp for this message for more information.
+
+      -TESTMODE
+
+[end TFW_921]
+
+ERROR (TFW-926): Syntax checking detected terminating errors.  Correct the errors noted in preceding messages and rerun.  [end TFW_926] 
+
+
+
+-------------------------------------------------------------------------------
+*                      Message Summary                                        *
+-------------------------------------------------------------------------------
+ Count  Number             First Instance of Message Text
+------- ------             ------------------------------
+
+  ERROR Messages...
+      1 ERROR (TFW-021): The option -summary is not valid for the report_faults command line.   
+      1 ERROR (TFW-921): Option -EXPERIMENT requires other option(s) which were not specified. If the other option isn't a valid option for the command, it may be a testmode characteristic. See the msgHelp for this message for more information.
+      1 ERROR (TFW-926): Syntax checking detected terminating errors.  Correct the errors noted in preceding messages and rerun.   
+
+ For a detailed explanation of a message and a suggested user response execute 'msgHelp <message id>'.  For example: msgHelp TDA-009
+
+-------------------------------------------------------------------------------

@@ -1,0 +1,236 @@
+Starting Command: report_test_structures 
+
+INFO (TDA-005): Command Line Invocation: 
+            report_test_structures -testmode FULLSCAN -workdir /home/user02/Desktop/EE25M113_genus/EDT4/work  [end TDA_005]
+
+INFO (TDA-014): Cadence(R) Modus(TM) DFT Software Solution, Version 19.12-s004_1, built Dec 04 2019 (linux26_64) [end TDA_014]
+
+INFO (TDA-015): Log File: /home/user02/Desktop/EE25M113_genus/EDT4/work/testresults/logs/log_report_test_structures_FULLSCAN_042626024357-775268000 [end TDA_015]
+
+INFO (TDA-007): Job Information:
+            Date Started: Sunday Apr 26 02:43:57 2026  IST
+            Host machine is vlsi011.iittp.ac.in, x86_64 running Linux 3.10.0-1160.99.1.el7.x86_64.
+            This job is process number 3154.
+[end TDA_007]
+
+INFO (TDA-009): Options/Values information.
+            (options marked with '*' have program generated values,
+             options marked with '+' were specified to default.)
+
+            -WORKDIR /home/user02/Desktop/EE25M113_genus/EDT4/work
+            -TESTMODE FULLSCAN
+
+            -LOGFILE /home/user02/Desktop/EE25M113_genus/EDT4/work/testresults/logs/log_report_test_structures_FULLSCAN_042626024357-775268000
+[end TDA_009]
+
+INFO (TLM-055): Design Summary
+                --------------
+
+Hierarchical Model:                  Flattened Model:
+          3,768  Blocks                       2,694  Blocks
+         11,529  Pins                         2,694  Nodes
+          7,281  Nets
+
+Primary Inputs:                      Primary Outputs:
+         47  Input Only                        57  Output Only
+          0  Input/Output                       0  Input/Output
+         47  Total Inputs                      57  Total Outputs
+
+Tied Nets:                           Dotted Nets:
+          0  Tied to 0                          0  Two-State
+          5  Tied to 1                          0  Three-State
+          0  Tied to X                          0  Total Dotted Nets
+          5  Total Tied Nets
+
+Selected Primitive Functions:
+          0  Clock Chopper (CHOP) primitives 
+          0  RAMs
+          0  ROMs
+          0  TSDs
+          0  Resistors
+          0  Transistors
+        162  MUX2s
+          0  Latches
+
+
+        160  Rising  Edge Flop
+        160  Total Flops
+
+        737  Technology Library Cell Instances
+
+[end TLM_055] 
+
+Information for Test Mode:  FULLSCAN
+-------------------------
+
+         Scan Type = GSD
+
+
+
+
+Control/Observe Chain Information for Test Mode:  FULLSCAN
+-----------------------------------------------
+
+     8 Control Chains (0 Control Only)
+     8 Observe Chains (0 Observe Only)
+     8 Chains are Control and Observe
+
+  Longest Scan Chain: 20 bits
+  Average Scan Chain Length: 20 bits
+
+
+  Control Chain: 1
+    Fed by: Scan-In
+    Number of Control Points: 1
+      Control Point Pin Index/Name          46/port:scan_in    Pipeline Stages: 0 
+    Load Point Pin Index/Name  46/port:scan_in
+    Length: 20
+    Scan Section: Scan_Section_Sequence
+  Observe Chain: 1
+    Number of Observe Points: 1
+      Observe Point Pin Index/Name         103/port:scan_out    Pipeline Stages: 0 
+    Unload Point Pin Index/Name  103/port:scan_out
+    Unload Point Inverted from Load Point
+    Length: 20
+    Scan Section: Scan_Section_Sequence
+
+
+  Control Chain: 2
+    Fed by: Scan-In
+    Number of Control Points: 1
+      Control Point Pin Index/Name           4/port:dft_sdi_1    Pipeline Stages: 0 
+    Load Point Pin Index/Name  4/port:dft_sdi_1
+    Length: 20
+    Scan Section: Scan_Section_Sequence
+  Observe Chain: 2
+    Number of Observe Points: 1
+      Observe Point Pin Index/Name          47/port:dft_sdo_1    Pipeline Stages: 0 
+    Unload Point Pin Index/Name  47/port:dft_sdo_1
+    Unload Point Inverted from Load Point
+    Length: 20
+    Scan Section: Scan_Section_Sequence
+
+
+  Control Chain: 3
+    Fed by: Scan-In
+    Number of Control Points: 1
+      Control Point Pin Index/Name           5/port:dft_sdi_2    Pipeline Stages: 0 
+    Load Point Pin Index/Name  5/port:dft_sdi_2
+    Length: 20
+    Scan Section: Scan_Section_Sequence
+  Observe Chain: 3
+    Number of Observe Points: 1
+      Observe Point Pin Index/Name          48/port:dft_sdo_2    Pipeline Stages: 0 
+    Unload Point Pin Index/Name  48/port:dft_sdo_2
+    Unload Point Inverted from Load Point
+    Length: 20
+    Scan Section: Scan_Section_Sequence
+
+
+  Control Chain: 4
+    Fed by: Scan-In
+    Number of Control Points: 1
+      Control Point Pin Index/Name           6/port:dft_sdi_3    Pipeline Stages: 0 
+    Load Point Pin Index/Name  6/port:dft_sdi_3
+    Length: 20
+    Scan Section: Scan_Section_Sequence
+  Observe Chain: 4
+    Number of Observe Points: 1
+      Observe Point Pin Index/Name          49/port:dft_sdo_3    Pipeline Stages: 0 
+    Unload Point Pin Index/Name  49/port:dft_sdo_3
+    Unload Point In Phase with Load Point
+    Length: 20
+    Scan Section: Scan_Section_Sequence
+
+
+  Control Chain: 5
+    Fed by: Scan-In
+    Number of Control Points: 1
+      Control Point Pin Index/Name           7/port:dft_sdi_4    Pipeline Stages: 0 
+    Load Point Pin Index/Name  7/port:dft_sdi_4
+    Length: 20
+    Scan Section: Scan_Section_Sequence
+  Observe Chain: 5
+    Number of Observe Points: 1
+      Observe Point Pin Index/Name          50/port:dft_sdo_4    Pipeline Stages: 0 
+    Unload Point Pin Index/Name  50/port:dft_sdo_4
+    Unload Point In Phase with Load Point
+    Length: 20
+    Scan Section: Scan_Section_Sequence
+
+
+  Control Chain: 6
+    Fed by: Scan-In
+    Number of Control Points: 1
+      Control Point Pin Index/Name           8/port:dft_sdi_5    Pipeline Stages: 0 
+    Load Point Pin Index/Name  8/port:dft_sdi_5
+    Length: 20
+    Scan Section: Scan_Section_Sequence
+  Observe Chain: 6
+    Number of Observe Points: 1
+      Observe Point Pin Index/Name          51/port:dft_sdo_5    Pipeline Stages: 0 
+    Unload Point Pin Index/Name  51/port:dft_sdo_5
+    Unload Point In Phase with Load Point
+    Length: 20
+    Scan Section: Scan_Section_Sequence
+
+
+  Control Chain: 7
+    Fed by: Scan-In
+    Number of Control Points: 1
+      Control Point Pin Index/Name           9/port:dft_sdi_6    Pipeline Stages: 0 
+    Load Point Pin Index/Name  9/port:dft_sdi_6
+    Length: 20
+    Scan Section: Scan_Section_Sequence
+  Observe Chain: 7
+    Number of Observe Points: 1
+      Observe Point Pin Index/Name          52/port:dft_sdo_6    Pipeline Stages: 0 
+    Unload Point Pin Index/Name  52/port:dft_sdo_6
+    Unload Point Inverted from Load Point
+    Length: 20
+    Scan Section: Scan_Section_Sequence
+
+
+  Control Chain: 8
+    Fed by: Scan-In
+    Number of Control Points: 1
+      Control Point Pin Index/Name          10/port:dft_sdi_7    Pipeline Stages: 0 
+    Load Point Pin Index/Name  10/port:dft_sdi_7
+    Length: 20
+    Scan Section: Scan_Section_Sequence
+  Observe Chain: 8
+    Number of Observe Points: 1
+      Observe Point Pin Index/Name          53/port:dft_sdo_7    Pipeline Stages: 0 
+    Unload Point Pin Index/Name  53/port:dft_sdo_7
+    Unload Point In Phase with Load Point
+    Length: 20
+    Scan Section: Scan_Section_Sequence
+
+
+Report completed.
+
+
+INFO (TDA-001): Maximum Memory used during the run and Cumulative Time in hours:minutes:seconds:
+
+                  Total Memory =            6,412,048  bytes
+
+                      CPU Time =    0:00:00.00
+                  Elapsed Time =    0:00:00.00                    [end TDA_001]
+
+     Date Ended:  Sunday Apr 26 02:43:58 2026  IST
+
+
+
+
+-------------------------------------------------------------------------------
+*                      Message Summary                                        *
+-------------------------------------------------------------------------------
+ Count  Number             First Instance of Message Text
+------- ------             ------------------------------
+
+  INFO Messages...
+      1 INFO (TLM-055): Design Summary
+
+ For a detailed explanation of a message and a suggested user response execute 'msgHelp <message id>'.  For example: msgHelp TDA-009
+
+-------------------------------------------------------------------------------

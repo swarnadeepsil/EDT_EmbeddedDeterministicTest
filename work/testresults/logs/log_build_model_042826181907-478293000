@@ -1,0 +1,141 @@
+Starting Command: build_model 
+
+INFO (TDA-005): Command Line Invocation: 
+            build_model -source outputs/s5378_dft.v -designtop s5378 -workdir work -designsource outputs/s5378_dft.v -techlib tsl18fs120_scl.v  [end TDA_005]
+
+INFO (TDA-014): Cadence(R) Modus(TM) DFT Software Solution, Version 19.12-s004_1, built Dec 04 2019 (linux26_64) [end TDA_014]
+
+INFO (TDA-015): Log File: work/testresults/logs/log_build_model_042826181907-478293000 [end TDA_015]
+
+INFO (TDA-007): Job Information:
+            Date Started: Tuesday Apr 28 18:19:07 2026  IST
+            Host machine is vlsi011.iittp.ac.in, x86_64 running Linux 3.10.0-1160.99.1.el7.x86_64.
+            This job is process number 23621.
+[end TDA_007]
+
+INFO (TDA-009): Options/Values information.
+            (options marked with '*' have program generated values,
+             options marked with '+' were specified to default.)
+
+            -WORKDIR work
+
+            -designtop s5378
+            -TECHLIB tsl18fs120_scl.v
+            -LOGFILE work/testresults/logs/log_build_model_042826181907-478293000
+            -DESIGNSOURCE outputs/s5378_dft.v
+[end TDA_009]
+INFO (TEI-195): Build Model - Controller starting: [end TEI_195] 
+
+
+Search Order  1:  "outputs/s5378_dft.v"
+Search Order  2:  "tsl18fs120_scl.v"
+
+
+
+Reading Verilog data from outputs/s5378_dft.v
+
+Verilog Parser complete - 1 modules, 5 gates, 0 user defined primitives.
+
+
+Reading Verilog data from tsl18fs120_scl.v
+
+Verilog Parser complete - 540 modules, 2798 gates, 55 user defined primitives.
+
+
+
+INFO (TEI-196): Build Model - Hierarchical Model Build starting: [end TEI_196] 
+
+WARNING (TEI-110): Pin 'NOTIFIER_REG' of 'cell U_FD_P_NO' has no external net connection for any usage in the design. Cell contents file: '/home/user02/Desktop/EE25M113_genus/EDT4/tsl18fs120_scl.v'.  [end TEI_110] 
+
+
+Number of blocks in the hierarchical model is: 3,768.
+
+Number of technology library cell instances in the hierarchical model is: 737.
+
+
+INFO (TEI-197): Build Model - Hierarchical Model Build completed. [end TEI_197] 
+
+
+
+INFO (TEI-198): Build Model - Flat Model Build starting: [end TEI_198] 
+
+ defaultTIE = X
+ defaultDFN = T
+
+
+INFO (TLM-055): Design Summary
+                --------------
+
+Hierarchical Model:                  Flattened Model:
+          3,768  Blocks                       2,694  Blocks
+         11,529  Pins                         2,694  Nodes
+          7,281  Nets
+
+Primary Inputs:                      Primary Outputs:
+         47  Input Only                        57  Output Only
+          0  Input/Output                       0  Input/Output
+         47  Total Inputs                      57  Total Outputs
+
+Tied Nets:                           Dotted Nets:
+          0  Tied to 0                          0  Two-State
+          5  Tied to 1                          0  Three-State
+          0  Tied to X                          0  Total Dotted Nets
+          5  Total Tied Nets
+
+Selected Primitive Functions:
+          0  Clock Chopper (CHOP) primitives 
+          0  RAMs
+          0  ROMs
+          0  TSDs
+          0  Resistors
+          0  Transistors
+        162  MUX2s
+          0  Latches
+
+
+        160  Rising  Edge Flop
+        160  Total Flops
+
+        737  Technology Library Cell Instances
+
+[end TLM_055] 
+
+
+INFO (TEI-199): Build Model - Flat Model Build completed.  [end TEI_199] 
+
+
+INFO (TDA-001): Maximum Memory used during the run and Cumulative Time in hours:minutes:seconds:
+
+                  Total Memory =           99,594,960  bytes
+
+                      CPU Time =    0:00:00.42
+                  Elapsed Time =    0:00:00.72                    [end TDA_001]
+
+
+
+INFO (TEI-200): Build Model - Controller completed. [end TEI_200] 
+
+
+
+
+-------------------------------------------------------------------------------
+*                      Message Summary                                        *
+-------------------------------------------------------------------------------
+ Count  Number             First Instance of Message Text
+------- ------             ------------------------------
+
+  INFO Messages...
+      1 INFO (TEI-195): Build Model - Controller starting:  
+      1 INFO (TEI-196): Build Model - Hierarchical Model Build starting:  
+      1 INFO (TEI-197): Build Model - Hierarchical Model Build completed.  
+      1 INFO (TEI-198): Build Model - Flat Model Build starting:  
+      1 INFO (TEI-199): Build Model - Flat Model Build completed.   
+      1 INFO (TEI-200): Build Model - Controller completed.  
+      1 INFO (TLM-055): Design Summary
+
+  WARNING Messages...
+      1 WARNING (TEI-110): Pin 'NOTIFIER_REG' of 'cell U_FD_P_NO' has no external net connection for any usage in the design. Cell contents file: '/home/user02/Desktop/EE25M113_genus/EDT4/tsl18fs120_scl.v'.   
+
+ For a detailed explanation of a message and a suggested user response execute 'msgHelp <message id>'.  For example: msgHelp TDA-009
+
+-------------------------------------------------------------------------------

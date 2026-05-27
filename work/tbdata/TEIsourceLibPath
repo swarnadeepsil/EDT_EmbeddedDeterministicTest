@@ -1,0 +1,3 @@
+SOURCE=outputs/s5378_dft.v
+TECHLIB=tsl18fs120_scl.v
+RUNDIR=/home/user02/Desktop/EE25M113_genus/EDT4/

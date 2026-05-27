@@ -1,0 +1,124 @@
+Starting Command: build_faultmodel 
+
+INFO (TDA-005): Command Line Invocation: 
+            build_faultmodel -workdir /home/user02/Desktop/EE25M113_genus/EDT4/work  [end TDA_005]
+
+INFO (TDA-014): Cadence(R) Modus(TM) DFT Software Solution, Version 19.12-s004_1, built Dec 04 2019 (linux26_64) [end TDA_014]
+
+INFO (TDA-015): Log File: /home/user02/Desktop/EE25M113_genus/EDT4/work/testresults/logs/log_build_faultmodel_042826181753-927306000 [end TDA_015]
+
+INFO (TDA-007): Job Information:
+            Date Started: Tuesday Apr 28 18:17:53 2026  IST
+            Host machine is vlsi011.iittp.ac.in, x86_64 running Linux 3.10.0-1160.99.1.el7.x86_64.
+            This job is process number 21819.
+[end TDA_007]
+
+INFO (TDA-009): Options/Values information.
+            (options marked with '*' have program generated values,
+             options marked with '+' were specified to default.)
+
+            -WORKDIR /home/user02/Desktop/EE25M113_genus/EDT4/work
+
+            -LOGFILE /home/user02/Desktop/EE25M113_genus/EDT4/work/testresults/logs/log_build_faultmodel_042826181753-927306000
+[end TDA_009]
+INFO (TFM-099): Build Fault Model started.  [end TFM_099] 
+INFO (TFM-102): Creating faultModel file /home/user02/Desktop/EE25M113_genus/EDT4/work/tbdata/faultModel.  [end TFM_102] 
+
+Global Ignored Static Fault Count            9
+Global Ignored Dynamic Fault Count          14
+
+
+                            Global Statistics
+
+                 -- ATCov --   ------------- Global Faults ----------------------
+                   Global      Total     Tested   Possibly  Redundant   Untested
+
+Total Static         0.00       6027          0          0          0       6027
+Collapsed Static     0.00       4246          0          0          0       4246
+PI Static            0.00         90          0          0          0         90
+PO Static            0.00        109          0          0          0        109
+
+Total Dynamic        0.00       6022          0          0          0       6022
+Collapsed Dynamic    0.00       5158          0          0          0       5158
+PI Dynamic           0.00         90          0          0          0         90
+PO Dynamic           0.00        104          0          0          0        104
+
+Parametric        
+
+IDDq                 0.00       6027          0                             6027
+
+
+
+INFO (TFM-103): Creating faultStatus file /home/user02/Desktop/EE25M113_genus/EDT4/work/tbdata/faultStatus.  [end TFM_103] 
+
+                           Testmode Statistics: FULLSCAN
+
+                   ---- ATCov ----   ---------------- Testmode Faults --------------------  ------------------ Global Faults --------------------
+                 Testmode Global      Total     Tested   Possibly  Redundant   Untested      Total     Tested   Possibly  Redundant   Untested
+
+Total Static         0.00   0.00       6027          0          0          0       6027       6027          0          0          0       6027
+Collapsed Static     0.00   0.00       4246          0          0          0       4246       4246          0          0          0       4246
+PI Static            0.00   0.00         90          0          0          0         90         90          0          0          0         90
+PO Static            0.00   0.00        109          0          0          0        109        109          0          0          0        109
+
+Total Dynamic        0.00   0.00       5700          0          0          0       5700       6022          0          0          0       6022
+Collapsed Dynamic    0.00   0.00       4836          0          0          0       4836       5158          0          0          0       5158
+PI Dynamic           0.00   0.00         88          0          0          0         88         90          0          0          0         90
+PO Dynamic           0.00   0.00        104          0          0          0        104        104          0          0          0        104
+
+Parametric        
+
+IDDq                 0.00   0.00       6027          0                             6027       6027          0                             6027
+
+Path                 0.00   0.00          0          0                                0          0          0                                0
+
+
+INFO (TFM-704): Maximum Global Test Coverage Statistics: 
+
+                  %Active    #Faults    #Active  #Inactive
+Total Static       100.00       6027       6027          0
+Collapsed Static   100.00       4246       4246          0
+PI Static          100.00         90         90          0
+PO Static          100.00        109        109          0
+
+Total Dynamic       94.65       6022       5700        322
+Collapsed Dynamic   93.76       5158       4836        322
+PI Dynamic          97.78         90         88          2
+PO Dynamic         100.00        104        104          0
+
+Parametric        
+
+There are 1 test mode(s) defined:
+      FULLSCAN
+
+[end TFM_704]
+INFO (TFM-109): Build Fault Model has completed with highest level severity message of INFO.  [end TFM_109] 
+
+INFO (TDA-001): Maximum Memory used during the run and Cumulative Time in hours:minutes:seconds:
+
+                  Total Memory =            7,997,168  bytes
+
+                      CPU Time =    0:00:00.00
+                  Elapsed Time =    0:00:00.01                    [end TDA_001]
+
+     Date Ended:  Tuesday Apr 28 18:17:59 2026  IST
+
+
+
+
+-------------------------------------------------------------------------------
+*                      Message Summary                                        *
+-------------------------------------------------------------------------------
+ Count  Number             First Instance of Message Text
+------- ------             ------------------------------
+
+  INFO Messages...
+      1 INFO (TFM-099): Build Fault Model started.   
+      1 INFO (TFM-102): Creating faultModel file /home/user02/Desktop/EE25M113_genus/EDT4/work/tbdata/faultModel.   
+      1 INFO (TFM-103): Creating faultStatus file /home/user02/Desktop/EE25M113_genus/EDT4/work/tbdata/faultStatus.   
+      1 INFO (TFM-109): Build Fault Model has completed with highest level severity message of INFO.   
+      1 INFO (TFM-704): Maximum Global Test Coverage Statistics: 
+
+ For a detailed explanation of a message and a suggested user response execute 'msgHelp <message id>'.  For example: msgHelp TDA-009
+
+-------------------------------------------------------------------------------

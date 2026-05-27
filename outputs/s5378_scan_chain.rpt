@@ -1,0 +1,219 @@
+Reporting 8 scan chains (muxed_scan)
+ 
+Chain 1: AutoChain_1 
+  scan_in:      dft_sdi_1 
+  scan_out:     dft_sdo_1   
+  shift_enable: SE (active high) 
+  clock_domain: s5378 (edge: rise)
+  length: 20
+    bit 1 	DFF_31_Q_reg  <CK (rise)>  
+    bit 2 	DFF_32_Q_reg  <CK (rise)>  
+    bit 3 	DFF_34_Q_reg  <CK (rise)>  
+    bit 4 	DFF_35_Q_reg  <CK (rise)>  
+    bit 5 	DFF_36_Q_reg  <CK (rise)>  
+    bit 6 	DFF_37_Q_reg  <CK (rise)>  
+    bit 7 	DFF_42_Q_reg  <CK (rise)>  
+    bit 8 	DFF_43_Q_reg  <CK (rise)>  
+    bit 9 	DFF_44_Q_reg  <CK (rise)>  
+    bit 10 	DFF_45_Q_reg  <CK (rise)>  
+    bit 11 	DFF_46_Q_reg  <CK (rise)>  
+    bit 12 	DFF_47_Q_reg  <CK (rise)>  
+    bit 13 	DFF_48_Q_reg  <CK (rise)>  
+    bit 14 	DFF_49_Q_reg  <CK (rise)>  
+    bit 15 	DFF_50_Q_reg  <CK (rise)>  
+    bit 16 	DFF_51_Q_reg  <CK (rise)>  
+    bit 17 	DFF_52_Q_reg  <CK (rise)>  
+    bit 18 	DFF_53_Q_reg  <CK (rise)>  
+    bit 19 	DFF_54_Q_reg  <CK (rise)>  
+    bit 20 	DFF_55_Q_reg  <CK (rise)>  
+------------------------
+Chain 2: AutoChain_2 
+  scan_in:      dft_sdi_2 
+  scan_out:     dft_sdo_2   
+  shift_enable: SE (active high) 
+  clock_domain: s5378 (edge: rise)
+  length: 20
+    bit 1 	DFF_56_Q_reg  <CK (rise)>  
+    bit 2 	DFF_57_Q_reg  <CK (rise)>  
+    bit 3 	DFF_58_Q_reg  <CK (rise)>  
+    bit 4 	DFF_59_Q_reg  <CK (rise)>  
+    bit 5 	DFF_60_Q_reg  <CK (rise)>  
+    bit 6 	DFF_61_Q_reg  <CK (rise)>  
+    bit 7 	DFF_62_Q_reg  <CK (rise)>  
+    bit 8 	DFF_63_Q_reg  <CK (rise)>  
+    bit 9 	DFF_64_Q_reg  <CK (rise)>  
+    bit 10 	DFF_65_Q_reg  <CK (rise)>  
+    bit 11 	DFF_66_Q_reg  <CK (rise)>  
+    bit 12 	DFF_67_Q_reg  <CK (rise)>  
+    bit 13 	DFF_68_Q_reg  <CK (rise)>  
+    bit 14 	DFF_69_Q_reg  <CK (rise)>  
+    bit 15 	DFF_70_Q_reg  <CK (rise)>  
+    bit 16 	DFF_71_Q_reg  <CK (rise)>  
+    bit 17 	DFF_72_Q_reg  <CK (rise)>  
+    bit 18 	DFF_73_Q_reg  <CK (rise)>  
+    bit 19 	DFF_74_Q_reg  <CK (rise)>  
+    bit 20 	DFF_75_Q_reg  <CK (rise)>  
+------------------------
+Chain 3: AutoChain_3 
+  scan_in:      dft_sdi_3 
+  scan_out:     dft_sdo_3   
+  shift_enable: SE (active high) 
+  clock_domain: s5378 (edge: rise)
+  length: 20
+    bit 1 	DFF_76_Q_reg  <CK (rise)>  
+    bit 2 	DFF_77_Q_reg  <CK (rise)>  
+    bit 3 	DFF_78_Q_reg  <CK (rise)>  
+    bit 4 	DFF_79_Q_reg  <CK (rise)>  
+    bit 5 	DFF_80_Q_reg  <CK (rise)>  
+    bit 6 	DFF_81_Q_reg  <CK (rise)>  
+    bit 7 	DFF_82_Q_reg  <CK (rise)>  
+    bit 8 	DFF_83_Q_reg  <CK (rise)>  
+    bit 9 	DFF_84_Q_reg  <CK (rise)>  
+    bit 10 	DFF_85_Q_reg  <CK (rise)>  
+    bit 11 	DFF_86_Q_reg  <CK (rise)>  
+    bit 12 	DFF_87_Q_reg  <CK (rise)>  
+    bit 13 	DFF_88_Q_reg  <CK (rise)>  
+    bit 14 	DFF_89_Q_reg  <CK (rise)>  
+    bit 15 	DFF_90_Q_reg  <CK (rise)>  
+    bit 16 	DFF_91_Q_reg  <CK (rise)>  
+    bit 17 	DFF_92_Q_reg  <CK (rise)>  
+    bit 18 	DFF_93_Q_reg  <CK (rise)>  
+    bit 19 	DFF_94_Q_reg  <CK (rise)>  
+    bit 20 	DFF_95_Q_reg  <CK (rise)>  
+------------------------
+Chain 4: AutoChain_4 
+  scan_in:      dft_sdi_4 
+  scan_out:     dft_sdo_4   
+  shift_enable: SE (active high) 
+  clock_domain: s5378 (edge: rise)
+  length: 20
+    bit 1 	DFF_96_Q_reg  <CK (rise)>  
+    bit 2 	DFF_97_Q_reg  <CK (rise)>  
+    bit 3 	DFF_98_Q_reg  <CK (rise)>  
+    bit 4 	DFF_99_Q_reg  <CK (rise)>  
+    bit 5 	DFF_100_Q_reg  <CK (rise)>  
+    bit 6 	DFF_101_Q_reg  <CK (rise)>  
+    bit 7 	DFF_102_Q_reg  <CK (rise)>  
+    bit 8 	DFF_103_Q_reg  <CK (rise)>  
+    bit 9 	DFF_104_Q_reg  <CK (rise)>  
+    bit 10 	DFF_105_Q_reg  <CK (rise)>  
+    bit 11 	DFF_106_Q_reg  <CK (rise)>  
+    bit 12 	DFF_107_Q_reg  <CK (rise)>  
+    bit 13 	DFF_108_Q_reg  <CK (rise)>  
+    bit 14 	DFF_109_Q_reg  <CK (rise)>  
+    bit 15 	DFF_110_Q_reg  <CK (rise)>  
+    bit 16 	DFF_111_Q_reg  <CK (rise)>  
+    bit 17 	DFF_112_Q_reg  <CK (rise)>  
+    bit 18 	DFF_113_Q_reg  <CK (rise)>  
+    bit 19 	DFF_114_Q_reg  <CK (rise)>  
+    bit 20 	DFF_115_Q_reg  <CK (rise)>  
+------------------------
+Chain 5: AutoChain_5 
+  scan_in:      dft_sdi_5 
+  scan_out:     dft_sdo_5   
+  shift_enable: SE (active high) 
+  clock_domain: s5378 (edge: rise)
+  length: 20
+    bit 1 	DFF_116_Q_reg  <CK (rise)>  
+    bit 2 	DFF_117_Q_reg  <CK (rise)>  
+    bit 3 	DFF_118_Q_reg  <CK (rise)>  
+    bit 4 	DFF_119_Q_reg  <CK (rise)>  
+    bit 5 	DFF_120_Q_reg  <CK (rise)>  
+    bit 6 	DFF_121_Q_reg  <CK (rise)>  
+    bit 7 	DFF_122_Q_reg  <CK (rise)>  
+    bit 8 	DFF_123_Q_reg  <CK (rise)>  
+    bit 9 	DFF_124_Q_reg  <CK (rise)>  
+    bit 10 	DFF_125_Q_reg  <CK (rise)>  
+    bit 11 	DFF_126_Q_reg  <CK (rise)>  
+    bit 12 	DFF_127_Q_reg  <CK (rise)>  
+    bit 13 	DFF_128_Q_reg  <CK (rise)>  
+    bit 14 	DFF_129_Q_reg  <CK (rise)>  
+    bit 15 	DFF_130_Q_reg  <CK (rise)>  
+    bit 16 	DFF_131_Q_reg  <CK (rise)>  
+    bit 17 	DFF_132_Q_reg  <CK (rise)>  
+    bit 18 	DFF_133_Q_reg  <CK (rise)>  
+    bit 19 	DFF_134_Q_reg  <CK (rise)>  
+    bit 20 	DFF_135_Q_reg  <CK (rise)>  
+------------------------
+Chain 6: AutoChain_6 
+  scan_in:      dft_sdi_6 
+  scan_out:     dft_sdo_6   
+  shift_enable: SE (active high) 
+  clock_domain: s5378 (edge: rise)
+  length: 20
+    bit 1 	DFF_139_Q_reg  <CK (rise)>  
+    bit 2 	DFF_140_Q_reg  <CK (rise)>  
+    bit 3 	DFF_141_Q_reg  <CK (rise)>  
+    bit 4 	DFF_142_Q_reg  <CK (rise)>  
+    bit 5 	DFF_143_Q_reg  <CK (rise)>  
+    bit 6 	DFF_144_Q_reg  <CK (rise)>  
+    bit 7 	DFF_145_Q_reg  <CK (rise)>  
+    bit 8 	DFF_146_Q_reg  <CK (rise)>  
+    bit 9 	DFF_147_Q_reg  <CK (rise)>  
+    bit 10 	DFF_148_Q_reg  <CK (rise)>  
+    bit 11 	DFF_149_Q_reg  <CK (rise)>  
+    bit 12 	DFF_150_Q_reg  <CK (rise)>  
+    bit 13 	DFF_151_Q_reg  <CK (rise)>  
+    bit 14 	DFF_152_Q_reg  <CK (rise)>  
+    bit 15 	DFF_153_Q_reg  <CK (rise)>  
+    bit 16 	DFF_154_Q_reg  <CK (rise)>  
+    bit 17 	DFF_155_Q_reg  <CK (rise)>  
+    bit 18 	DFF_156_Q_reg  <CK (rise)>  
+    bit 19 	DFF_157_Q_reg  <CK (rise)>  
+    bit 20 	DFF_158_Q_reg  <CK (rise)>  
+------------------------
+Chain 7: AutoChain_7 
+  scan_in:      dft_sdi_7 
+  scan_out:     dft_sdo_7   
+  shift_enable: SE (active high) 
+  clock_domain: s5378 (edge: rise)
+  length: 20
+    bit 1 	DFF_159_Q_reg  <CK (rise)>  
+    bit 2 	DFF_160_Q_reg  <CK (rise)>  
+    bit 3 	DFF_161_Q_reg  <CK (rise)>  
+    bit 4 	DFF_162_Q_reg  <CK (rise)>  
+    bit 5 	DFF_163_Q_reg  <CK (rise)>  
+    bit 6 	DFF_164_Q_reg  <CK (rise)>  
+    bit 7 	DFF_165_Q_reg  <CK (rise)>  
+    bit 8 	DFF_166_Q_reg  <CK (rise)>  
+    bit 9 	DFF_167_Q_reg  <CK (rise)>  
+    bit 10 	DFF_168_Q_reg  <CK (rise)>  
+    bit 11 	DFF_169_Q_reg  <CK (rise)>  
+    bit 12 	DFF_170_Q_reg  <CK (rise)>  
+    bit 13 	DFF_171_Q_reg  <CK (rise)>  
+    bit 14 	DFF_172_Q_reg  <CK (rise)>  
+    bit 15 	DFF_173_Q_reg  <CK (rise)>  
+    bit 16 	DFF_174_Q_reg  <CK (rise)>  
+    bit 17 	DFF_175_Q_reg  <CK (rise)>  
+    bit 18 	DFF_176_Q_reg  <CK (rise)>  
+    bit 19 	DFF_177_Q_reg  <CK (rise)>  
+    bit 20 	DFF_178_Q_reg  <CK (rise)>  
+------------------------
+Chain 8: top_chain 
+  scan_in:      scan_in 
+  scan_out:     scan_out   
+  shift_enable: SE (active high) 
+  clock_domain: s5378 (edge: rise)
+  length: 20
+    bit 1 	DFF_0_Q_reg  <CK (rise)>  
+    bit 2 	DFF_1_Q_reg  <CK (rise)>  
+    bit 3 	DFF_2_Q_reg  <CK (rise)>  
+    bit 4 	DFF_3_Q_reg  <CK (rise)>  
+    bit 5 	DFF_4_Q_reg  <CK (rise)>  
+    bit 6 	DFF_9_Q_reg  <CK (rise)>  
+    bit 7 	DFF_10_Q_reg  <CK (rise)>  
+    bit 8 	DFF_11_Q_reg  <CK (rise)>  
+    bit 9 	DFF_12_Q_reg  <CK (rise)>  
+    bit 10 	DFF_13_Q_reg  <CK (rise)>  
+    bit 11 	DFF_14_Q_reg  <CK (rise)>  
+    bit 12 	DFF_15_Q_reg  <CK (rise)>  
+    bit 13 	DFF_16_Q_reg  <CK (rise)>  
+    bit 14 	DFF_17_Q_reg  <CK (rise)>  
+    bit 15 	DFF_18_Q_reg  <CK (rise)>  
+    bit 16 	DFF_20_Q_reg  <CK (rise)>  
+    bit 17 	DFF_21_Q_reg  <CK (rise)>  
+    bit 18 	DFF_28_Q_reg  <CK (rise)>  
+    bit 19 	DFF_29_Q_reg  <CK (rise)>  
+    bit 20 	DFF_30_Q_reg  <CK (rise)>  
+------------------------
+

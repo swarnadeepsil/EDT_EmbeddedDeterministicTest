@@ -1,0 +1,233 @@
+VERSION 5.5 ;
+NAMESCASESENSITIVE ON ;
+DIVIDERCHAR "/" ;
+BUSBITCHARS "[]" ;
+DESIGN s5378 ;
+
+SCANCHAINS 8 ;
+  - AutoChain_4_seg1_test_clk_rising 
+    + PARTITION p_test_clk_rising 
+      MAXBITS 20
+    + START PIN dft_sdi_4
+    + FLOATING 
+       DFF_96_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_97_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_98_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_99_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_100_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_101_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_102_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_103_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_104_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_105_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_106_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_107_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_108_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_109_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_110_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_111_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_112_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_113_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_114_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_115_Q_reg ( IN SD ) ( OUT QN ) 
+    + STOP PIN dft_sdo_4
+;
+
+  - AutoChain_1_seg1_test_clk_rising 
+    + PARTITION p_test_clk_rising 
+      MAXBITS 20
+    + START PIN dft_sdi_1
+    + FLOATING 
+       DFF_31_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_32_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_34_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_35_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_36_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_37_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_42_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_43_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_44_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_45_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_46_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_47_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_48_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_49_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_50_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_51_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_52_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_53_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_54_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_55_Q_reg ( IN SD ) ( OUT Q ) 
+    + STOP PIN dft_sdo_1
+;
+
+  - AutoChain_2_seg1_test_clk_rising 
+    + PARTITION p_test_clk_rising 
+      MAXBITS 20
+    + START PIN dft_sdi_2
+    + FLOATING 
+       DFF_56_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_57_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_58_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_59_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_60_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_61_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_62_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_63_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_64_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_65_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_66_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_67_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_68_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_69_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_70_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_71_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_72_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_73_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_74_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_75_Q_reg ( IN SD ) ( OUT Q ) 
+    + STOP PIN dft_sdo_2
+;
+
+  - AutoChain_3_seg1_test_clk_rising 
+    + PARTITION p_test_clk_rising 
+      MAXBITS 20
+    + START PIN dft_sdi_3
+    + FLOATING 
+       DFF_76_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_77_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_78_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_79_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_80_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_81_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_82_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_83_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_84_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_85_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_86_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_87_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_88_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_89_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_90_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_91_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_92_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_93_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_94_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_95_Q_reg ( IN SD ) ( OUT Q ) 
+    + STOP PIN dft_sdo_3
+;
+
+  - top_chain_seg1_test_clk_rising 
+    + PARTITION p_test_clk_rising 
+      MAXBITS 20
+    + START PIN scan_in
+    + FLOATING 
+       DFF_0_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_1_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_2_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_3_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_4_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_9_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_10_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_11_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_12_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_13_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_14_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_15_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_16_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_17_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_18_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_20_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_21_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_28_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_29_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_30_Q_reg ( IN SD ) ( OUT QN ) 
+    + STOP PIN scan_out
+;
+
+  - AutoChain_5_seg1_test_clk_rising 
+    + PARTITION p_test_clk_rising 
+      MAXBITS 20
+    + START PIN dft_sdi_5
+    + FLOATING 
+       DFF_116_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_117_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_118_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_119_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_120_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_121_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_122_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_123_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_124_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_125_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_126_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_127_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_128_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_129_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_130_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_131_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_132_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_133_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_134_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_135_Q_reg ( IN SD ) ( OUT Q ) 
+    + STOP PIN dft_sdo_5
+;
+
+  - AutoChain_6_seg1_test_clk_rising 
+    + PARTITION p_test_clk_rising 
+      MAXBITS 20
+    + START PIN dft_sdi_6
+    + FLOATING 
+       DFF_139_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_140_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_141_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_142_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_143_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_144_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_145_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_146_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_147_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_148_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_149_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_150_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_151_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_152_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_153_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_154_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_155_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_156_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_157_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_158_Q_reg ( IN SD ) ( OUT Q ) 
+    + STOP PIN dft_sdo_6
+;
+
+  - AutoChain_7_seg1_test_clk_rising 
+    + PARTITION p_test_clk_rising 
+      MAXBITS 20
+    + START PIN dft_sdi_7
+    + FLOATING 
+       DFF_159_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_160_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_161_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_162_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_163_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_164_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_165_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_166_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_167_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_168_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_169_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_170_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_171_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_172_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_173_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_174_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_175_Q_reg ( IN SD ) ( OUT QN ) 
+       DFF_176_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_177_Q_reg ( IN SD ) ( OUT Q ) 
+       DFF_178_Q_reg ( IN SD ) ( OUT QN ) 
+    + STOP PIN dft_sdo_7
+;
+
+END SCANCHAINS 
+END DESIGN 

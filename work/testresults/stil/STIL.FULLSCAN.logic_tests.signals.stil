@@ -1,0 +1,237 @@
+STIL 1.0; 
+
+//***************************************************************************//
+//                             STIL SIGNALS FILE                             //
+//Cadence(R) Modus(TM) DFT Software Solution, Version 19.12-s004_1, built Dec//
+//***************************************************************************//
+//                                                                           //
+//  FILE CREATED..............April 28, 2026 at 18:19:26                     //
+//                                                                           //
+//  PROJECT NAME..............work                                           //
+//                                                                           //
+//  TESTMODE..................FULLSCAN                                       //
+//                                                                           //
+//  INEXPERIMENT..............logic_tests                                    //
+//                                                                           //
+//  TDR.......................dummy.tdr                                      //
+//                                                                           //
+//  TEST PERIOD...............80.000   TEST TIME UNITS...........ns          //
+//  TEST PULSE WIDTH..........8.000                                          //
+//  TEST STROBE OFFSET........72.000   TEST STROBE TYPE..........edge        //
+//  TEST BIDI OFFSET..........0.000                                          //
+//  TEST PI OFFSET............0.000    X VALUE...................Z           //
+//                                                                           //
+//                                     SCAN OVERLAP..............yes         //
+//  SCAN PERIOD...............80.000   SCAN TIME UNITS...........ns          //
+//  SCAN PULSE WIDTH..........8.000                                          //
+//  SCAN STROBE OFFSET........8.000    SCAN STROBE TYPE..........edge        //
+//  SCAN BIDI OFFSET..........0.000                                          //
+//  SCAN PI OFFSET............0.000    X VALUE...................Z           //
+//                                                                           //
+//                                                                           //
+//   Individually set PIs                                                    //
+//  "CK" (PI # 1)                                                            //
+//  TEST OFFSET...............8.000    PULSE WIDTH...............8.000       //
+//  SCAN OFFSET...............16.000   PULSE WIDTH...............8.000       //
+//                                                                           //
+//  Active TESTMODEs TM = 1 ..FULLSCAN                                       //
+//                                                                           //
+//***************************************************************************//
+
+//***************************************************************************//
+//                              DEFINE SIGNALS                               //
+//***************************************************************************//
+
+  Signals { 
+    "CK" In;      // pinName = CK;  tf = -ES  ; testOffset = 8.000000;  scanOffset = 16.000000;  
+    "GND" In;      // pinName = GND; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "SE" In;      // pinName = SE;  tf = +SE  ; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "VDD" In;      // pinName = VDD; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "dft_sdi_1" In;      // pinName = dft_sdi_1;  tf =  SI1 ; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "dft_sdi_2" In;      // pinName = dft_sdi_2;  tf =  SI2 ; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "dft_sdi_3" In;      // pinName = dft_sdi_3;  tf =  SI3 ; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "dft_sdi_4" In;      // pinName = dft_sdi_4;  tf =  SI4 ; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "dft_sdi_5" In;      // pinName = dft_sdi_5;  tf =  SI5 ; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "dft_sdi_6" In;      // pinName = dft_sdi_6;  tf =  SI6 ; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "dft_sdi_7" In;      // pinName = dft_sdi_7;  tf =  SI7 ; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "n3065gat" In;      // pinName = n3065gat; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "n3066gat" In;      // pinName = n3066gat; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "n3067gat" In;      // pinName = n3067gat; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "n3068gat" In;      // pinName = n3068gat; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "n3069gat" In;      // pinName = n3069gat; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "n3070gat" In;      // pinName = n3070gat; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "n3071gat" In;      // pinName = n3071gat; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "n3072gat" In;      // pinName = n3072gat; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "n3073gat" In;      // pinName = n3073gat; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "n3074gat" In;      // pinName = n3074gat; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "n3075gat" In;      // pinName = n3075gat; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "n3076gat" In;      // pinName = n3076gat; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "n3077gat" In;      // pinName = n3077gat; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "n3078gat" In;      // pinName = n3078gat; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "n3079gat" In;      // pinName = n3079gat; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "n3080gat" In;      // pinName = n3080gat; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "n3081gat" In;      // pinName = n3081gat; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "n3082gat" In;      // pinName = n3082gat; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "n3083gat" In;      // pinName = n3083gat; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "n3084gat" In;      // pinName = n3084gat; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "n3085gat" In;      // pinName = n3085gat; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "n3086gat" In;      // pinName = n3086gat; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "n3087gat" In;      // pinName = n3087gat; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "n3088gat" In;      // pinName = n3088gat; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "n3089gat" In;      // pinName = n3089gat; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "n3090gat" In;      // pinName = n3090gat; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "n3091gat" In;      // pinName = n3091gat; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "n3092gat" In;      // pinName = n3092gat; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "n3093gat" In;      // pinName = n3093gat; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "n3094gat" In;      // pinName = n3094gat; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "n3095gat" In;      // pinName = n3095gat; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "n3097gat" In;      // pinName = n3097gat; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "n3098gat" In;      // pinName = n3098gat; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "n3099gat" In;      // pinName = n3099gat; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "n3100gat" In;      // pinName = n3100gat; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "scan_in" In;      // pinName = scan_in;  tf =  SI  ; testOffset = 0.000000;  scanOffset = 0.000000;  
+    "dft_sdo_1" Out;      // pinName = dft_sdo_1;  tf =  SO1 ; 
+    "dft_sdo_2" Out;      // pinName = dft_sdo_2;  tf =  SO2 ; 
+    "dft_sdo_3" Out;      // pinName = dft_sdo_3;  tf =  SO3 ; 
+    "dft_sdo_4" Out;      // pinName = dft_sdo_4;  tf =  SO4 ; 
+    "dft_sdo_5" Out;      // pinName = dft_sdo_5;  tf =  SO5 ; 
+    "dft_sdo_6" Out;      // pinName = dft_sdo_6;  tf =  SO6 ; 
+    "dft_sdo_7" Out;      // pinName = dft_sdo_7;  tf =  SO7 ; 
+    "n3104gat" Out;      // pinName = n3104gat; 
+    "n3105gat" Out;      // pinName = n3105gat; 
+    "n3106gat" Out;      // pinName = n3106gat; 
+    "n3107gat" Out;      // pinName = n3107gat; 
+    "n3108gat" Out;      // pinName = n3108gat; 
+    "n3109gat" Out;      // pinName = n3109gat; 
+    "n3110gat" Out;      // pinName = n3110gat; 
+    "n3111gat" Out;      // pinName = n3111gat; 
+    "n3112gat" Out;      // pinName = n3112gat; 
+    "n3113gat" Out;      // pinName = n3113gat; 
+    "n3114gat" Out;      // pinName = n3114gat; 
+    "n3115gat" Out;      // pinName = n3115gat; 
+    "n3116gat" Out;      // pinName = n3116gat; 
+    "n3117gat" Out;      // pinName = n3117gat; 
+    "n3118gat" Out;      // pinName = n3118gat; 
+    "n3119gat" Out;      // pinName = n3119gat; 
+    "n3120gat" Out;      // pinName = n3120gat; 
+    "n3121gat" Out;      // pinName = n3121gat; 
+    "n3122gat" Out;      // pinName = n3122gat; 
+    "n3123gat" Out;      // pinName = n3123gat; 
+    "n3124gat" Out;      // pinName = n3124gat; 
+    "n3125gat" Out;      // pinName = n3125gat; 
+    "n3126gat" Out;      // pinName = n3126gat; 
+    "n3127gat" Out;      // pinName = n3127gat; 
+    "n3128gat" Out;      // pinName = n3128gat; 
+    "n3129gat" Out;      // pinName = n3129gat; 
+    "n3130gat" Out;      // pinName = n3130gat; 
+    "n3131gat" Out;      // pinName = n3131gat; 
+    "n3132gat" Out;      // pinName = n3132gat; 
+    "n3133gat" Out;      // pinName = n3133gat; 
+    "n3134gat" Out;      // pinName = n3134gat; 
+    "n3135gat" Out;      // pinName = n3135gat; 
+    "n3136gat" Out;      // pinName = n3136gat; 
+    "n3137gat" Out;      // pinName = n3137gat; 
+    "n3138gat" Out;      // pinName = n3138gat; 
+    "n3139gat" Out;      // pinName = n3139gat; 
+    "n3140gat" Out;      // pinName = n3140gat; 
+    "n3141gat" Out;      // pinName = n3141gat; 
+    "n3142gat" Out;      // pinName = n3142gat; 
+    "n3143gat" Out;      // pinName = n3143gat; 
+    "n3144gat" Out;      // pinName = n3144gat; 
+    "n3145gat" Out;      // pinName = n3145gat; 
+    "n3146gat" Out;      // pinName = n3146gat; 
+    "n3147gat" Out;      // pinName = n3147gat; 
+    "n3148gat" Out;      // pinName = n3148gat; 
+    "n3149gat" Out;      // pinName = n3149gat; 
+    "n3150gat" Out;      // pinName = n3150gat; 
+    "n3151gat" Out;      // pinName = n3151gat; 
+    "n3152gat" Out;      // pinName = n3152gat; 
+    "scan_out" Out;      // pinName = scan_out;  tf =  SO  ; 
+  } 
+
+//***************************************************************************//
+//                           DEFINE SIGNAL GROUPS                            //
+//***************************************************************************//
+
+  SignalGroups { 
+
+    "ALLPIs" = '"CK"+"GND"+"SE"+"VDD"+"dft_sdi_1"+"dft_sdi_2"+"dft_sdi_3"
+               +"dft_sdi_4"+"dft_sdi_5"+"dft_sdi_6"+"dft_sdi_7"+"n3065gat"
+               +"n3066gat"+"n3067gat"+"n3068gat"+"n3069gat"+"n3070gat"
+               +"n3071gat"+"n3072gat"+"n3073gat"+"n3074gat"+"n3075gat"
+               +"n3076gat"+"n3077gat"+"n3078gat"+"n3079gat"+"n3080gat"
+               +"n3081gat"+"n3082gat"+"n3083gat"+"n3084gat"+"n3085gat"
+               +"n3086gat"+"n3087gat"+"n3088gat"+"n3089gat"+"n3090gat"
+               +"n3091gat"+"n3092gat"+"n3093gat"+"n3094gat"+"n3095gat"
+               +"n3097gat"+"n3098gat"+"n3099gat"+"n3100gat"+"scan_in"'; 
+
+    "ALLPOs" = '"dft_sdo_1"+"dft_sdo_2"+"dft_sdo_3"+"dft_sdo_4"+"dft_sdo_5"
+               +"dft_sdo_6"+"dft_sdo_7"+"n3104gat"+"n3105gat"+"n3106gat"
+               +"n3107gat"+"n3108gat"+"n3109gat"+"n3110gat"+"n3111gat"
+               +"n3112gat"+"n3113gat"+"n3114gat"+"n3115gat"+"n3116gat"
+               +"n3117gat"+"n3118gat"+"n3119gat"+"n3120gat"+"n3121gat"
+               +"n3122gat"+"n3123gat"+"n3124gat"+"n3125gat"+"n3126gat"
+               +"n3127gat"+"n3128gat"+"n3129gat"+"n3130gat"+"n3131gat"
+               +"n3132gat"+"n3133gat"+"n3134gat"+"n3135gat"+"n3136gat"
+               +"n3137gat"+"n3138gat"+"n3139gat"+"n3140gat"+"n3141gat"
+               +"n3142gat"+"n3143gat"+"n3144gat"+"n3145gat"+"n3146gat"
+               +"n3147gat"+"n3148gat"+"n3149gat"+"n3150gat"+"n3151gat"
+               +"n3152gat"+"scan_out"'; 
+
+    "CR_1_TM_1" = '"scan_in"' { ScanIn 20; } 
+    "CR_2_TM_1" = '"dft_sdi_1"' { ScanIn 20; } 
+    "CR_3_TM_1" = '"dft_sdi_2"' { ScanIn 20; } 
+    "CR_4_TM_1" = '"dft_sdi_3"' { ScanIn 20; } 
+    "CR_5_TM_1" = '"dft_sdi_4"' { ScanIn 20; } 
+    "CR_6_TM_1" = '"dft_sdi_5"' { ScanIn 20; } 
+    "CR_7_TM_1" = '"dft_sdi_6"' { ScanIn 20; } 
+    "CR_8_TM_1" = '"dft_sdi_7"' { ScanIn 20; } 
+
+    "OR_1_TM_1" = '"scan_out"' { ScanOut 20; } 
+    "OR_2_TM_1" = '"dft_sdo_1"' { ScanOut 20; } 
+    "OR_3_TM_1" = '"dft_sdo_2"' { ScanOut 20; } 
+    "OR_4_TM_1" = '"dft_sdo_3"' { ScanOut 20; } 
+    "OR_5_TM_1" = '"dft_sdo_4"' { ScanOut 20; } 
+    "OR_6_TM_1" = '"dft_sdo_5"' { ScanOut 20; } 
+    "OR_7_TM_1" = '"dft_sdo_6"' { ScanOut 20; } 
+    "OR_8_TM_1" = '"dft_sdo_7"' { ScanOut 20; } 
+
+    "ALLCLKs_TM_1" = '"CK"'; 
+
+    "ALLECs_TM_1" = '"CK"'; 
+
+    "ALLSIs_CR_TM_1" = '"CR_1_TM_1"+"CR_2_TM_1"+"CR_3_TM_1"+"CR_4_TM_1"+
+                       "CR_5_TM_1"+"CR_6_TM_1"+"CR_7_TM_1"+"CR_8_TM_1"'; 
+
+    "ALLSOs_OR_TM_1" = '"OR_1_TM_1"+"OR_2_TM_1"+"OR_3_TM_1"+"OR_4_TM_1"+
+                       "OR_5_TM_1"+"OR_6_TM_1"+"OR_7_TM_1"+"OR_8_TM_1"'; 
+
+  } 
+
+//***************************************************************************//
+//                               DEFINE MACROS                               //
+//***************************************************************************//
+
+  MacroDefs { 
+
+    "TEST" { WaveformTable "test_cycle"; 
+      Vector { 
+        "ALLPOs" = %; 
+        "ALLPIs" = %; } } 
+
+    "SCAN_CYCLE_TM_1" { WaveformTable "scan_cycle_TM_1"; 
+      Vector { 
+        "ALLPOs" = %; 
+        "ALLPIs" = %; } } 
+
+    "SCAN_TM_1" { WaveformTable "scan_cycle_TM_1"; 
+      Condition { 
+        "ALLPOs" =  \r57 X; 
+        "ALLSIs_CR_TM_1" = \r8 0 ; 
+        "ALLCLKs_TM_1" = 0; 
+        } 
+      Shift { Vector { 
+        "ALLSOs_OR_TM_1" = #; 
+        "ALLSIs_CR_TM_1" = #; 
+        "ALLECs_TM_1" = P; } } } 
+} 

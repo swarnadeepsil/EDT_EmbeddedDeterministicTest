@@ -1,0 +1,73 @@
+Starting Command: build_model 
+
+INFO (TDA-005): Command Line Invocation: 
+            build_model -cell s5378  [end TDA_005]
+
+INFO (TDA-014): Cadence(R) Modus(TM) DFT Software Solution, Version 19.12-s004_1, built Dec 04 2019 (linux26_64) [end TDA_014]
+
+INFO (TDA-015): Log File: /home/user02/Desktop/EE25M113_genus/EDT4/outputs/modus_setup/testresults/logs/log_build_model_042626112637-812940000 [end TDA_015]
+
+INFO (TDA-007): Job Information:
+            Date Started: Sunday Apr 26 11:26:37 2026  IST
+            Host machine is vlsi011.iittp.ac.in, x86_64 running Linux 3.10.0-1160.99.1.el7.x86_64.
+            This job is process number 17958.
+[end TDA_007]
+
+INFO (TDA-009): Options/Values information.
+            (options marked with '*' have program generated values,
+             options marked with '+' were specified to default.)
+
+            -WORKDIR /home/user02/Desktop/EE25M113_genus/EDT4/outputs/modus_setup
+
+            -designtop s5378
+            -LOGFILE /home/user02/Desktop/EE25M113_genus/EDT4/outputs/modus_setup/testresults/logs/log_build_model_042626112637-812940000
+[end TDA_009]
+INFO (TFW-117): Modus checked out a modus_atpg license.  [end TFW_117] 
+INFO (TEI-195): Build Model - Controller starting: [end TEI_195] 
+
+ERROR (TFW-901): Required option -DESIGNSOURCE must be specified.  [end TFW_901] 
+
+ERROR (TFW-926): Syntax checking detected terminating errors.  Correct the errors noted in preceding messages and rerun.  [end TFW_926] 
+
+INFO (TDA-005): Command Line Invocation: 
+            TEImport -SOURCE -TECHLIB  [end TDA_005]
+
+-------------------------------------------------------------------------------------------
+Cadence(R) Modus(TM) DFT Software Solution, Version 19.12-s004_1, built Dec 04 2019 (linux26_64)
+
+-------------------------------------------------------------------------------------------
+
+INFO (TDA-007): Job Information:
+            Date Started: Sunday Apr 26 11:26:39 2026  IST
+            Host machine is vlsi011.iittp.ac.in, x86_64 running Linux 3.10.0-1160.99.1.el7.x86_64.
+            This job is process number 17995.
+[end TDA_007]
+
+INFO (TDA-009): Options/Values information.
+            (options marked with '*' have program generated values,
+             options marked with '+' were specified to default.)
+
+
+[end TDA_009]
+INFO (TFW-119): Modus checked in a modus_atpg license.  [end TFW_119] 
+
+
+
+-------------------------------------------------------------------------------
+*                      Message Summary                                        *
+-------------------------------------------------------------------------------
+ Count  Number             First Instance of Message Text
+------- ------             ------------------------------
+
+  INFO Messages...
+      1 INFO (TEI-195): Build Model - Controller starting:  
+      1 INFO (TFW-117): Modus checked out a modus_atpg license.   
+      1 INFO (TFW-119): Modus checked in a modus_atpg license.   
+
+  ERROR Messages...
+      1 ERROR (TFW-901): Required option -DESIGNSOURCE must be specified.   
+      1 ERROR (TFW-926): Syntax checking detected terminating errors.  Correct the errors noted in preceding messages and rerun.   
+
+ For a detailed explanation of a message and a suggested user response execute 'msgHelp <message id>'.  For example: msgHelp TDA-009
+
+-------------------------------------------------------------------------------

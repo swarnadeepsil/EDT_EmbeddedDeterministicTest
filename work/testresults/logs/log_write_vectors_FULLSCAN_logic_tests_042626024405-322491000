@@ -1,0 +1,45 @@
+Starting Command: write_vectors 
+
+INFO (TDA-005): Command Line Invocation: 
+            write_vectors -file outputs/s5378_vectors.stil -language stil -inexperiment logic_tests -testmode FULLSCAN -workdir /home/user02/Desktop/EE25M113_genus/EDT4/work  [end TDA_005]
+
+INFO (TDA-014): Cadence(R) Modus(TM) DFT Software Solution, Version 19.12-s004_1, built Dec 04 2019 (linux26_64) [end TDA_014]
+
+INFO (TDA-015): Log File: /home/user02/Desktop/EE25M113_genus/EDT4/work/testresults/logs/log_write_vectors_FULLSCAN_logic_tests_042626024405-322491000 [end TDA_015]
+
+INFO (TDA-007): Job Information:
+            Date Started: Sunday Apr 26 02:44:05 2026  IST
+            Host machine is vlsi011.iittp.ac.in, x86_64 running Linux 3.10.0-1160.99.1.el7.x86_64.
+            This job is process number 3223.
+[end TDA_007]
+
+INFO (TDA-009): Options/Values information.
+            (options marked with '*' have program generated values,
+             options marked with '+' were specified to default.)
+
+            -WORKDIR /home/user02/Desktop/EE25M113_genus/EDT4/work
+            -TESTMODE FULLSCAN
+
+            -INEXPERIMENT logic_tests
+            -LOGFILE /home/user02/Desktop/EE25M113_genus/EDT4/work/testresults/logs/log_write_vectors_FULLSCAN_logic_tests_042626024405-322491000
+            -language stil
+[end TDA_009]
+ERROR (TFW-021): The option -file is not valid for the write_vectors command line.  [end TFW_021] 
+
+ERROR (TFW-926): Syntax checking detected terminating errors.  Correct the errors noted in preceding messages and rerun.  [end TFW_926] 
+
+
+
+-------------------------------------------------------------------------------
+*                      Message Summary                                        *
+-------------------------------------------------------------------------------
+ Count  Number             First Instance of Message Text
+------- ------             ------------------------------
+
+  ERROR Messages...
+      1 ERROR (TFW-021): The option -file is not valid for the write_vectors command line.   
+      1 ERROR (TFW-926): Syntax checking detected terminating errors.  Correct the errors noted in preceding messages and rerun.   
+
+ For a detailed explanation of a message and a suggested user response execute 'msgHelp <message id>'.  For example: msgHelp TDA-009
+
+-------------------------------------------------------------------------------
